@@ -3,8 +3,9 @@
 ### Dispense
 
 * dispense function (one pad)
-* dispense function (all selected pad)
+* dispense function (all selected pads)
   * interuptable !?
+* consider pad style and size
 
 ### UI
 
@@ -13,6 +14,9 @@
 
 ### Gerber import
 
+* more support
+  * "O" pad type, is circle with hole, you may not want to dispense into the center ?
+  * some gerbers have freestyle line pads ??
 * more layers ?
   * board borders / cuts
 * selecting a component would be cool
