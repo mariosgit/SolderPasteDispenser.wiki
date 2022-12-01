@@ -16,4 +16,4 @@ Marlin G-Code docs are there https://marlinfw.org/meta/gcode/
 
 ### How to ???
 
-* Change speed ?
+* Change speed ? Is it feedrate ? Set max feedrate for XY to 100mm/s: ```M203 X100 Y100```
