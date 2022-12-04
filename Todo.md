@@ -6,6 +6,7 @@
 * dispense function (all selected pads)
   * interuptable !?
 * consider pad style and size
+* Test row with varying dispense parameters
 
 ### UI
 
