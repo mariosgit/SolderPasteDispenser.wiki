@@ -25,4 +25,4 @@
   * would be cool to integrate in KiCad's BOM view.
 * check other repos https://github.com/search?l=JavaScript&q=gerber&type=Repositories 
   * SVG viewer example https://tracespace.io/view/  (drop all files at once or a zip) - nice, renders slow !
-
+  * [3D-Gerber-Viewer](https://github.com/KentuckySolarCar/3D-Gerber-Viewer) - cool sauschnell, uses threejs ! Only simple JS.
