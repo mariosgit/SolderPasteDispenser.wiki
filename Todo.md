@@ -23,3 +23,5 @@
 * selecting a component would be cool
   * most likely not contained in gerbers
   * would be cool to integrate in KiCad's BOM view.
+* check other repos https://github.com/search?l=JavaScript&q=gerber&type=Repositories 
+
