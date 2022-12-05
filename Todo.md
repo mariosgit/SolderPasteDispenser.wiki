@@ -24,4 +24,5 @@
   * most likely not contained in gerbers
   * would be cool to integrate in KiCad's BOM view.
 * check other repos https://github.com/search?l=JavaScript&q=gerber&type=Repositories 
+  * SVG viewer example https://tracespace.io/view/  (drop all files at once or a zip) - nice.
 
