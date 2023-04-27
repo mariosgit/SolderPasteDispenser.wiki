@@ -27,8 +27,11 @@ At the top of the left panel you find areas with white lines, labeled "xy" and "
 #### Zero
 
 You need to align the device zero coord with your pcb.
+
 1. Move the syringe or the PCB on the dispenser device, such that the syringe is exactly aligned with one of the pads on your PCB - all dimensions including Z - the syringe should almost touch the PCB pad.
 2. Select the same PAD in the loaded gerber (highlight with the big cross). Then right click and click on "set zero"
+
+The zero position will be marked with a big black cross.
 
 ### UI
 
