@@ -16,7 +16,7 @@ Click somewhere or drag over some pads, the selected pads highlight with purple 
 
 Plug the dispenser into a USB port.
 
-In the right panel you find a button "connect" or a list of devices with connect buttons. Click It.
+In the right panel you find a button "connect" or a list of devices with connect buttons. Click It! You might be asked to select a serial device. You may need to allow usage of serial devices.
 
 In the lower right you should see some commands running through and the dispenser does a homing run.
 
